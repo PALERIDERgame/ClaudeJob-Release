@@ -13,6 +13,8 @@ This release fork intentionally does not include any real resume, contact inform
 
 ## Setup
 
+For the complete walkthrough, including Obsidian vault setup, see `SETUP-GUIDE.md`.
+
 1. Install Python dependencies:
 
    ```powershell
@@ -34,7 +36,7 @@ This release fork intentionally does not include any real resume, contact inform
    python tools/build_resume.py qa/your_resume.json
    ```
 
-Generated resumes are written to `outputs/`, which is ignored by git.
+Generated resumes are written to `outputs/`, which is ignored by git. The `vault/` folder can be opened directly in Obsidian for local application tracking.
 
 ## Privacy model
 
