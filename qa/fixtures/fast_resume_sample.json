@@ -1,0 +1,58 @@
+﻿{
+  "archetype": "operations_admin",
+  "job": {
+    "role_title": "Operations Coordinator",
+    "company": "Example Company",
+    "industry": "Professional Services",
+    "seniority": "Associate",
+    "must_have_keywords": ["operations coordination", "scheduling", "stakeholder communication"],
+    "preferred_keywords": ["CRM", "reporting", "process improvement"],
+    "recurring_phrases": ["detail-oriented", "cross-functional coordination"],
+    "resume_angle": "operations_admin",
+    "match_strength": "High",
+    "match_reason": "Strong overlap with coordination, reporting, scheduling, and process improvement responsibilities."
+  },
+  "resume": {
+    "output_path": "outputs/Resume_ExampleCompany_OperationsCoordinator.docx",
+    "key_emphasis": "Operations coordination",
+    "contact": {
+      "name": "Candidate Name",
+      "email": "candidate@example.com",
+      "linkedin": "linkedin.com/in/candidate",
+      "phone": "(555) 010-0000",
+      "location": "City, ST"
+    },
+    "summary": "Operations coordinator with experience improving workflows, maintaining clean records, and supporting cross-functional teams. Strengths include scheduling, stakeholder communication, CRM hygiene, and reporting, with a track record of reducing turnaround time through better intake and tracking processes.",
+    "experience": [
+      {
+        "company": "Example Operations Company",
+        "location": "City, ST",
+        "title": "Operations Manager",
+        "dates": "January 2022 - Present",
+        "max_bullets": 3,
+        "bullets": [
+          "Improved intake and tracking workflows, reducing turnaround time by 24% while maintaining clean documentation.",
+          "Coordinated schedules, vendor communication, and executive priorities across a 12-person team.",
+          "Built weekly reporting dashboards used by leadership to monitor service levels and open issues."
+        ]
+      },
+      {
+        "company": "Example Growth Studio",
+        "location": "Remote",
+        "title": "Campaign Coordinator",
+        "dates": "June 2019 - December 2021",
+        "max_bullets": 2,
+        "bullets": [
+          "Managed campaign calendars, stakeholder updates, and performance reports across email, social, and field channels.",
+          "Maintained CRM records for 1,200+ contacts and improved follow-up consistency through structured status tracking."
+        ]
+      }
+    ],
+    "education": "Example University, Bachelor of Arts in Communications, 2018",
+    "skills": ["Operations Coordination", "Scheduling", "Stakeholder Communication", "CRM Hygiene", "Reporting", "Process Improvement", "Vendor Management", "Microsoft Excel", "Google Workspace"]
+  },
+  "vault": {
+    "date": "2026-06-09",
+    "tags": ["sample", "operations"]
+  }
+}

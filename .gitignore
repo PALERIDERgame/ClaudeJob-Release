@@ -1,0 +1,52 @@
+﻿# Python cache and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+node_modules/
+
+# Local secrets and machine-specific files
+.env
+.env.*
+Thumbs.db
+.DS_Store
+.claude/
+.obsidian/
+
+# Private resume source material
+context/master-resume.docx
+context/master-resume-unpacked/
+context/master-resume-extract.md
+context/tech-projects.md
+
+# Generated resume and document outputs
+outputs/
+*.docx
+*.tmp
+~$*
+
+# Temporary tailoring inputs and generated QA render artifacts
+qa/*.json
+qa/*.md
+qa/*_render/
+qa/*_render_v*/
+qa/render_*/
+qa/**/*.png
+qa/**/*.log
+qa/vault_updates/
+
+# Keep reusable fixtures trackable
+!qa/fixtures/
+!qa/fixtures/**
+
+# Generated/private vault history
+vault/index.md
+vault/applications/*.md
+vault/raw/job-descriptions/*.md
+vault/sessions/*.md
+vault/wiki/**/*.md
+!vault/**/.gitkeep
+!vault/README.md
